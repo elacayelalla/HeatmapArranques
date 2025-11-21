@@ -5,7 +5,7 @@ import requests
 import pandas as pd
 
 # ========== CONFIGURACIÓN ==========
-API_KEY = "AIzaSyDn1WqH6_Ry1zSf50OXrB9r5A8voS9_hU4"               # <-- Pega aquí tu API Key de Google
+API_KEY = ""               # <-- Pega aquí tu API Key de Google
 INPUT_FILE = "coordenadas.xlsx"           # Archivo de entrada
 INPUT_SHEET = 0                           # Hoja de Excel (índice o nombre)
 LAT_COL = "Latitud"                       # Columna con latitud
